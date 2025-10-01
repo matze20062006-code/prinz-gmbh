@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kontakt zur Prinz GmbH – Standorte in Arbing und Münzbach.">
+  <title>Kontakt – Prinz GmbH</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="Prinz GmbH Logo" class="logo">
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="leistungen.html">Leistungen</a></li>
+        <li><a href="referenzen.html">Referenzen</a></li>
+        <li><a href="kontakt.html" class="active">Kontakt</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <main>
+    <h1>Kontakt</h1>
+    <p><strong>Prinz GmbH</strong><br>
+    Technologiestraße 5<br>
+    4341 Arbing<br>
+    Österreich</p>
+
+    <p>E-Mail: <a href="mailto:office@prinz-bohrungen.at">office@prinz-bohrungen.at</a></p>
+
+    <h2>Kontaktformular</h2>
+    <form action="mailto:office@prinz-bohrungen.at" method="post" enctype="text/plain">
+      <input type="text" name="Name" placeholder="Ihr Name" required>
+      <input type="email" name="Email" placeholder="Ihre E-Mail" required>
+      <textarea name="Nachricht" placeholder="Ihre Nachricht" required></textarea>
+      <button type="submit">Absenden</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 Prinz GmbH</p>
+  </footer>
+</body>
+</html>

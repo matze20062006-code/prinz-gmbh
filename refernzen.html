@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Referenzen und Projekte der Prinz GmbH – Brunnenbau, Bohrungen, Spezialtiefbau.">
+  <title>Referenzen – Prinz GmbH</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="Prinz GmbH Logo" class="logo">
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="leistungen.html">Leistungen</a></li>
+        <li><a href="referenzen.html" class="active">Referenzen</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <main>
+    <h1>Referenzen</h1>
+    <p>Hier sehen Sie einige unserer Projekte:</p>
+
+    <div class="slider">
+      <div class="slides">
+        <img src="images/Foto.17_2.webp" alt="Projekt 1">
+        <img src="images/Foto.17_2.webp" alt="Projekt 2">
+        <img src="images/Foto.17_2.webp" alt="Projekt 3">
+      </div>
+      <button class="prev" onclick="prevSlide()">❮</button>
+      <button class="next" onclick="nextSlide()">❯</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Prinz GmbH</p>
+  </footer>
+</body>
+</html>
